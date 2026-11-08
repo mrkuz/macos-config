@@ -106,14 +106,20 @@
       "datagrip"
       "firefox"
       "gimp"
-      "google-chrome"
       "intellij-idea-ce"
       "key-codes"
       "rectangle-pro"
-      "telegram-desktop"
       "visual-studio-code"
       "vorta"
       "whatsapp"
+      # Work
+      "1password"
+      "1password-cli"
+      "dbeaver-community"
+      "google-chrome"
+      "microsoft-office"
+      "microsoft-teams"
+      "telegram-desktop"
     ];
     masApps = {
       # "Keynote" = 361285480;
