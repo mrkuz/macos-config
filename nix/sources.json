@@ -5,10 +5,10 @@
         "homepage": "http://angleproject.org",
         "owner": "google",
         "repo": "angle",
-        "rev": "b82a564646a26535ccedfa7a69134c0fd6654ac2",
-        "sha256": "0zlsr664hwzw37dqpzi0x8abj7521miplyr9hsq99rxd1rgq7sy7",
+        "rev": "07f9e37e36e071305869f9cc2585bc4b5ecb605e",
+        "sha256": "0dmyqsinsjjzgad58haycma99hx5ngxh2p6mfjda66ym56x57rzr",
         "type": "tarball",
-        "url": "https://github.com/google/angle/archive/b82a564646a26535ccedfa7a69134c0fd6654ac2.tar.gz",
+        "url": "https://github.com/google/angle/archive/07f9e37e36e071305869f9cc2585bc4b5ecb605e.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "chromium-aarch64-darwin": {
@@ -24,10 +24,10 @@
         "homepage": "",
         "owner": "j-x-z",
         "repo": "cocoa-way",
-        "rev": "e18c0b3e42cc1c6200ebf28a2d28f15ab56b2609",
-        "sha256": "1bczxr21zb7a020abdk04k49adpvjgawr9z78m01blajgzjwhhbm",
+        "rev": "2ec48fad281c4e8185b0c268b3e751cce09e21f0",
+        "sha256": "17x9v0y51m3cdqkh3api09i4vrr9ihrl5ynhg9bgy7jns735rbax",
         "type": "tarball",
-        "url": "https://github.com/j-x-z/cocoa-way/archive/e18c0b3e42cc1c6200ebf28a2d28f15ab56b2609.tar.gz",
+        "url": "https://github.com/j-x-z/cocoa-way/archive/2ec48fad281c4e8185b0c268b3e751cce09e21f0.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "libepoxy": {
@@ -55,16 +55,16 @@
         "homepage": null,
         "owner": "lima-vm",
         "repo": "socket_vmnet",
-        "rev": "a061a8133f5f27d5e99da5dfb95d64d04fd4364a",
-        "sha256": "15aq4vj491v5fb4mda6dk3rcbdh5s39abkp6nrjb1j5f8dxbl37j",
+        "rev": "3e4fa24f6add2489ab908afd81aeb5b7a327493a",
+        "sha256": "0pjg1kx40syfadnhvh5agrafjvmkcvlp6z4d79r4zynrs9xwiv3z",
         "type": "tarball",
-        "url": "https://github.com/lima-vm/socket_vmnet/archive/a061a8133f5f27d5e99da5dfb95d64d04fd4364a.tar.gz",
+        "url": "https://github.com/lima-vm/socket_vmnet/archive/3e4fa24f6add2489ab908afd81aeb5b7a327493a.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "virglrenderer": {
         "branch": "main",
         "repo": "https://gitlab.freedesktop.org/virgl/virglrenderer.git",
-        "rev": "07a5bc398dfffdc36ad20a3476348753aa10a322",
+        "rev": "8d49ed66381342722a3ef49b05cbf34b826cdf21",
         "type": "git"
     },
     "virglrenderer-akihikodaki": {
